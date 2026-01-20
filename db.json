@@ -1,0 +1,44 @@
+{
+  "employeeDetails": [
+    {
+      "fullName": "Babitha",
+      "dept": "sdfghjk",
+      "age": "23",
+      "emplId": "sdfgh678",
+      "salary": "67000",
+      "id": 1
+    },
+    {
+      "fullName": "dfghjk",
+      "dept": "cvbnm,",
+      "age": "45",
+      "emplId": "dfghjk",
+      "salary": "7890",
+      "id": 3
+    },
+    {
+      "fullName": "dfghjk",
+      "dept": "cvbnm",
+      "age": "45",
+      "emplId": "sdfghj",
+      "salary": "7890",
+      "id": 4
+    },
+    {
+      "fullName": "asdfgh",
+      "dept": "xcvbn",
+      "age": "34",
+      "emplId": "56789",
+      "salary": "456789",
+      "id": 5
+    },
+    {
+      "fullName": "ertyui",
+      "dept": "vbnm",
+      "age": "56",
+      "emplId": "uio",
+      "salary": "7890",
+      "id": 6
+    }
+  ]
+}
